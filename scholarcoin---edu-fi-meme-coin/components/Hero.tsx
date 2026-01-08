@@ -34,13 +34,13 @@ export const Hero: React.FC = () => {
 
             <div className="flex flex-col sm:flex-row gap-4">
               <a 
-                href={PANCAKESWAP_URL}
+                href={https://four.meme/}
                 target="_blank"
                 rel="noreferrer"
                 className="flex items-center justify-center gap-2 bg-bnbGold hover:bg-[#FFD700] text-academyBlue font-bold py-4 px-8 rounded-2xl transition-all shadow-lg shadow-bnbGold/20 active:scale-95"
               >
                 <Rocket className="w-5 h-5" />
-                Buy on PancakeSwap
+                Buy on Four meme
               </a>
               <a 
                 href={CHART_URL}
